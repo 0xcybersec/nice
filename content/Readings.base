@@ -1,9 +1,9 @@
 views:
   - type: cards
-    name: 视图
+    name: CISSP
     filters:
       and:
-        - file.folder == "content/Readings"
+        - file.tags.contains("cissp")
     order:
       - cover
       - Publish
