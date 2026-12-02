@@ -3,9 +3,9 @@ views:
     name: 视图
     filters:
       or:
-        - file.folder == "content/Frameworks/NICE_DD_WRL-001/Tasks (50)"
-        - file.folder == "content/Frameworks/NICE_DD_WRL-001/Skills (48)"
-        - file.folder == "content/Frameworks/NICE_DD_WRL-001/Knowledge (121)"
+        - file.inFolder("content/00_Cybersecurity Architect/02_Tasks")
+        - file.inFolder("content/00_Cybersecurity Architect/03_Knowledge")
+        - file.inFolder("content/00_Cybersecurity Architect/04_Skills")
     order:
       - file.name
       - TKS ID
