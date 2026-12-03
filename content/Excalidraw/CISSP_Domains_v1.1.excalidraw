@@ -24249,7 +24249,7 @@
 		{
 			"id": "mLaIXqegPydSI_3uQLYt6",
 			"type": "arrow",
-			"x": 5216.824537938953,
+			"x": 5216.824537938954,
 			"y": 4996.392855939774,
 			"width": 61.95701504990848,
 			"height": 124.86968515166882,
@@ -24268,11 +24268,11 @@
 				"type": 2
 			},
 			"seed": 1570888986,
-			"version": 282,
-			"versionNonce": 849472132,
+			"version": 283,
+			"versionNonce": 1288277115,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1796212574819,
+			"updated": 1796307661272,
 			"link": null,
 			"locked": false,
 			"points": [
@@ -24285,7 +24285,7 @@
 					-63.95928978276879
 				],
 				[
-					2.503848211666991,
+					2.5038482116679006,
 					-124.86968515166882
 				]
 			],
@@ -24315,10 +24315,10 @@
 		{
 			"id": "S1p_uGH4lYXems_qBYp3S",
 			"type": "arrow",
-			"x": 5287.507149139182,
+			"x": 5287.50714913918,
 			"y": 4957.9968406186235,
 			"width": 132.36024394989545,
-			"height": 184.00076050085408,
+			"height": 184.00076050085045,
 			"angle": 2.935801549336327,
 			"strokeColor": "#1971c2",
 			"backgroundColor": "#ffec99",
@@ -24334,11 +24334,11 @@
 				"type": 2
 			},
 			"seed": 105040838,
-			"version": 353,
-			"versionNonce": 931789316,
+			"version": 354,
+			"versionNonce": 1316504859,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1796212574819,
+			"updated": 1796307661272,
 			"link": null,
 			"locked": false,
 			"points": [
@@ -24352,7 +24352,7 @@
 				],
 				[
 					-70.35471518298527,
-					-184.00076050085408
+					-184.00076050085045
 				]
 			],
 			"lastCommittedPoint": null,
@@ -40967,7 +40967,7 @@
 		"currentItemEndArrowhead": "arrow",
 		"currentItemArrowType": "round",
 		"currentItemFrameRole": null,
-		"scrollX": -7883.636260897914,
+		"scrollX": -6143.636260897914,
 		"scrollY": 289.41774274235286,
 		"zoom": {
 			"value": 0.1
@@ -41012,7 +41012,6 @@
 		"inputDevice": "auto",
 		"showHints": true
 	},
-	"prevTextMode": "parsed",
 	"files": {
 		"dcf8ed3fefc9e4df26dd85968b7826a77835908f": {
 			"mimeType": "image/png",
