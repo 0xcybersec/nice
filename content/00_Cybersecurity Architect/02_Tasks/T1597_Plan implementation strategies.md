@@ -1,8 +1,9 @@
 ---
 type:
   - Task
-nice_id: T1508
-work_role: NICE_DD_WRL-001
+nice_id: T1597
+work_role:
+  - NICE_DD_WRL-002
 competency_area:
 domain:
 status:

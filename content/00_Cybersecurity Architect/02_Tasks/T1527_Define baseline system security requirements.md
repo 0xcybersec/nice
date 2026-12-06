@@ -2,7 +2,9 @@
 type:
   - Task
 nice_id: T1527
-work_role: NICE_DD_WRL-001
+work_role:
+  - NICE_DD_WRL-001
+  - NICE_DD_WRL-002
 competency_area:
 domain:
 status:
