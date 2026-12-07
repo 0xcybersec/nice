@@ -40,4 +40,17 @@ https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-16.pdf
 
 ## 学习笔记
 TLS提供了安全通信,而它依靠TLS证书,用它来提供Trust可靠性.防止MITM
-现状是企业并未认识到
+现状是企业并未认识到证书管理的重要性,证书也被不同的小组管理着,它们是不同服务器或系统的管理员.而安全团队很难把这个事做到统一管理.NIST SP1800-16用于提供以下方面的指导
+- defining operational and security policies and identifying roles and responsililitites
+- establishing comprehensive certificate inventories and ownership tracking
+- conducting continuous monitoring of certificates' operational and security status
+- automating certificate management to minimize human error and maximize efficiency on a large scale
+- enabling rapid migration to new certificates and keys when certificates authorities or cryptographic mechanisms are found to be weak, compromised, or vulnerable
+
+风险点,已经列进了Risk Ratings
+- application outages caused by expired TLS server cert
+- hidden intrusion, exfiltration, disclosure of sensitive data, or other attacks  resulting from encrypted threats or server impersonation
+- application outages or attacks resulting from delayed replacement of large numbers of cert and private keys in response to either CA compromise or discovery of vulnerabilities in cryptographic algorithms or libraries
+
+
+
