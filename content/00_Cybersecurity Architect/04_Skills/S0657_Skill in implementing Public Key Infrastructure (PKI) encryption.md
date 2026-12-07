@@ -53,4 +53,5 @@ TLS提供了安全通信,而它依靠TLS证书,用它来提供Trust可靠性.防
 - application outages or attacks resulting from delayed replacement of large numbers of cert and private keys in response to either CA compromise or discovery of vulnerabilities in cryptographic algorithms or libraries
 
 
-
+Scope
+只限定Server端的证书管理,而Client端的不在讨论范围.
