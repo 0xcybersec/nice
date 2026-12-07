@@ -55,3 +55,5 @@ TLS提供了安全通信,而它依靠TLS证书,用它来提供Trust可靠性.防
 
 Scope
 只限定Server端的证书管理,而Client端的不在讨论范围.
+组织可以选择实施TLS Traffic Inspection,也可以不这样.主要取决于Tradeoff,在流量安全性和流量可见性之间.
+CP的FW有没有这个Inspection呢?
