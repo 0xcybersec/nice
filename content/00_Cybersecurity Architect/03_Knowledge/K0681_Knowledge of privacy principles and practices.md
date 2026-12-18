@@ -22,6 +22,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
+我的理解就是,这部分有ISO的27017标准,日本这边有P Mark认证,还有个人情报保护法,当然欧洲有GDPR,美国部分州也有,这部分可以搜集整理一下.
 
 ## 3. Technical Details
 
