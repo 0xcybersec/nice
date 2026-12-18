@@ -22,7 +22,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
-
+理解用户需求其实挺难的,用户经常会自己带着方案来问你行不行,但其实还是要了解他们的目的是什么,为什么要选这个
 ## 3. Technical Details
 
 ## 4. Standards & References

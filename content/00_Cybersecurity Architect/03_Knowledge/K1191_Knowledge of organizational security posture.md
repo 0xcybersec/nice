@@ -21,7 +21,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
-
+这个我在KPMG是知道他们有写过份的,但是现公司好像没有,但内部还是要有一个吧,
 ## 3. Technical Details
 
 ## 4. Standards & References

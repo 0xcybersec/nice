@@ -22,7 +22,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
-
+无论是自己开发的系统,还是拿来主义用别人的系统,都是要考虑到备份,防灾需求的.多长时间作一次备份,使用什么样的备份方法,备份之后还要进行测试确认有效性这些都要考虑到.
 ## 3. Technical Details
 
 ## 4. Standards & References

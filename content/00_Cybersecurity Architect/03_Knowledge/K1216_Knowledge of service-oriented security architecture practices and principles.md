@@ -23,6 +23,7 @@ last_reviewed:
 
 ## 2. Understanding
 
+
 ## 3. Technical Details
 
 ## 4. Standards & References

@@ -22,6 +22,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
+哪些是PII信息,哪些是准PII信息,现在信息的种类和形式也多了起来,这部分要好好梳理一下.
 
 ## 3. Technical Details
 

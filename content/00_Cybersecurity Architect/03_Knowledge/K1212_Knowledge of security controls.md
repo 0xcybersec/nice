@@ -22,6 +22,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
+安全控制这个我能联想到CISSP中的几种分类, Physical,Technoical,Administrative这3种,然后每一种下面又有许多很细小的防范对策,我可以再找时间把这一块内容补齐.
 
 ## 3. Technical Details
 

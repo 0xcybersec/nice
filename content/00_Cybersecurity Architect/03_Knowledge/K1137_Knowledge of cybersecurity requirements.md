@@ -20,7 +20,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
-
+这个太宽泛了,不过确实在工作中很难有成文的规定,因为大多数只是Mindset的问题,要根据实际情况去调整.
 ## 3. Technical Details
 
 ## 4. Standards & References

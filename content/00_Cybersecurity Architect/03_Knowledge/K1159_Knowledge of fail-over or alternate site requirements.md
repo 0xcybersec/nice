@@ -22,6 +22,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
+这个就是DRP的内容了,各个据点都 有一个Backup
 
 ## 3. Technical Details
 

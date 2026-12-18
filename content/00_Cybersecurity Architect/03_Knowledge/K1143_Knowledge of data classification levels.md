@@ -20,6 +20,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
+这个也相对容易,很多时间都只是分类的名称不同,但CISSP中也是有军用和商用的2类参考层级,可以拿过来放这里.
 
 ## 3. Technical Details
 
