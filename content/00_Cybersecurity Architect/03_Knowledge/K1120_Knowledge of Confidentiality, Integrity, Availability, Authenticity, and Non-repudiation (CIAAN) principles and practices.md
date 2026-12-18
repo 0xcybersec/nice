@@ -22,7 +22,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
-概念的东西很好写出来,Practice就有点
+概念的东西很好写出来,Practice的话只能找点实际的例子了.
 
 ## 3. Technical Details
 
