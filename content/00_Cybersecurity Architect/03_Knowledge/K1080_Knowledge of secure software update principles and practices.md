@@ -20,6 +20,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
+软件更新基本上算是常识了,但是如何更新很麻烦,如果用Intune统一管理的话,其实很方便 ,但是很难把所有软件都放到Intune里.
 
 ## 3. Technical Details
 

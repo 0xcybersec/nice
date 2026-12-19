@@ -22,6 +22,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
+这里应该说是的信息论吧
 
 ## 3. Technical Details
 

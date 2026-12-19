@@ -20,7 +20,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
-
+这个就是网络基础了,除了书本中的路由协议,还有其他TCP/IP的许多协议要看Cisco的教材吧.有时间补充一下.
 ## 3. Technical Details
 
 ## 4. Standards & References

@@ -22,7 +22,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
-
+感觉这个和另一个Knowledge有关系.
 ## 3. Technical Details
 
 ## 4. Standards & References

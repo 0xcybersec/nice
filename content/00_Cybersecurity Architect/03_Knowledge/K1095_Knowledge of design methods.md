@@ -22,6 +22,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
+设计方法应该是开发相关的
 
 ## 3. Technical Details
 

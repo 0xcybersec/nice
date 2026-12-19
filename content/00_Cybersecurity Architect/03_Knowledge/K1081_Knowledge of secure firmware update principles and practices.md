@@ -20,6 +20,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
+其实所有的设备都有固件,我们的PC,路由器,交换机,AP这些都有,但是没有人关心.
 
 ## 3. Technical Details
 
