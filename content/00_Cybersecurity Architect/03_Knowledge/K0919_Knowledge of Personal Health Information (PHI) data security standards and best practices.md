@@ -20,6 +20,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
+这个主要是面向消费者的行业,比如药品,医疗等.
 
 ## 3. Technical Details
 

@@ -22,7 +22,7 @@ last_reviewed:
 官方定义
 
 ## 2. Understanding
-
+PPP是这个意思我还真第一次看到,我以为它表示的是个人防护用品.
 ## 3. Technical Details
 
 ## 4. Standards & References
